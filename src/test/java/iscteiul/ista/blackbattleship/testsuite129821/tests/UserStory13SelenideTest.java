@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 /**
  * Classe de teste em Selenide para a User Story 13.
  */
-class UserStory13Test {
+class UserStory13SelenideTest {
 
     private UserStory13Page userStory13Page;
 
