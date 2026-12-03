@@ -52,3 +52,4 @@ Rúben Fonseca: 129837
 * **US22:** Como utilizador, quero explorar a loja da plataforma (`/en/shop`) e visualizar pacotes de moedas virtuais (`/en/shop/virtual-coins`), para saber como adquirir saldo para itens cosméticos.
 * **US23:** Como utilizador, quero navegar pelas secções de avatares (`/en/shop/avatars`) e emojis (`/en/shop/emojis`), para personalizar a minha aparência e reações durante as partidas.
 * **US24:** Como utilizador, quero consultar os planos de subscrição Plus (`/en/pricing/plus`) e Gruppo (`/en/pricing/gruppo`), para conhecer as vantagens adicionais disponíveis na plataforma.
+* **US25:** Como utilizador, quero explorar a loja da plataforma (`/en/shop`) e visualizar os pacotes de boosters (`/en/shop/boosters`), para saber como adquirir boosters para utilizar durante o jogo.
