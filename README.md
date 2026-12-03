@@ -8,6 +8,11 @@ Pedro Figueiredo: 129897
 
 Rúben Fonseca: 129837
 
+## Link do Vídeo de Demonstração
+
+(Obs: Sabemos que poderíamos correr tudo ao mesmo tempo, porém, com a política de privacidade e com as cookies, alguns testes falhavam inesperadamente, o que foi preferível correr um TestSuite de cada vez)
+
+Link do Vídeo: [youtu.be/TAxajTFxA64](https://youtu.be/TAxajTFxA64)
 
 ## Scrum Product Backlog - Batalha Naval Online (Papergames.io)
 
